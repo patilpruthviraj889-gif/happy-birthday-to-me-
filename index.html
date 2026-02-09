@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Aditi ❤️</title>
+<meta charset="UTF-8">
+
+<style>
+body {
+  margin: 0;
+  background: radial-gradient(circle, #0f0c29, #302b63, #24243e);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 3em;
+  color: #ff9ad5;
+}
+
+#message {
+  max-width: 700px;
+  margin: 40px auto;
+  font-size: 1.3em;
+  line-height: 1.6;
+  opacity: 0;
+  transition: opacity 2s;
+}
+
+.photos img {
+  width: 180px;
+  border-radius: 15px;
+  margin: 10px;
+  opacity: 0;
+  transition: opacity 2s, transform 2s;
+}
+
+.photos img:hover {
+  transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎂 Happy Birthday Aditi 🎂</h1>
+
+<div id="message">
+Two years ago, you walked into my life and made it brighter than ever.  
+Every smile of yours feels like home to me.  
+Thank you for loving me, supporting me, and choosing us every day.  
+I’m grateful for you today and always. ❤️
+</div>
+
+<div class="photos">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+</div>
+
+<script>
+// Show message
+setTimeout(() => {
+  document.getElementById("message").style.opacity = 1;
+}, 2000);
+
+// Show photos
+setTimeout(() => {
+  document.querySelectorAll(".photos img").forEach(img => {
+    img.style.opacity = 1;
+  });
+}, 4000);
+
+// Fireworks animation
+for (let i = 0; i < 120; i++) {
+  let spark = document.createElement("div");
+  spark.style.position = "absolute";
+  spark.style.width = "4px";
+  spark.style.height = "4px";
+  spark.style.background = `hsl(${Math.random()*360},100%,60%)`;
+  spark.style.top = Math.random() * 100 + "%";
+  spark.style.left = Math.random() * 100 + "%";
+  spark.style.borderRadius = "50%";
+  document.body.appendChild(spark);
+}
+</script>
+
+</body>
+</html>
